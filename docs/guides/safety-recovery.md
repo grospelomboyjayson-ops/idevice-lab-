@@ -1,5 +1,9 @@
 # Safety, Backup and Recovery Checklist
 
+**Created by JaysonTech45 · iDevice Lab**  
+Project owner and maintainer: **JaysonTech45**.
+
+
 ## Before jailbreak
 - [ ] Confirm the device is yours or you have explicit authorization.
 - [ ] Record model, iOS version and build locally.
@@ -29,3 +33,7 @@
 - A step risks data loss and you do not have a verified backup.
 
 Never use this project to bypass Activation Lock, passcodes, MDM, account protections or ownership controls.
+
+---
+
+**iDevice Lab · JaysonTech45** — Project creator, owner, and maintainer: **JaysonTech45**.
