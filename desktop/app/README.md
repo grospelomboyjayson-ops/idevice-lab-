@@ -5,7 +5,7 @@ JaysonTech45's cross-platform desktop application prototype, targeting Windows a
 ## Current prototype scope
 
 - Desktop shell and JaysonTech45-branded interface.
-- Manual iPhone model, iOS version, and optional build entry.
+- Bundled compatibility database and model/iOS version range checks.\n- Device details, official method catalog, diagnostics, and safety/recovery panels.
 - Clear placeholder for the future USB device-detection module.
 - No jailbreak execution, exploit code, or automatic device modification.
 
