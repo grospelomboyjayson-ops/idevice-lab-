@@ -1,5 +1,9 @@
 # Jailbreak Guides
 
+**Created by JaysonTech45 · iDevice Lab**  
+Project owner and maintainer: **JaysonTech45**.
+
+
 This directory contains model- and version-specific guides. A guide may be added only after checking the tool maintainer's current documentation and confirming the exact device/software scope.
 
 ## Current tool families
@@ -24,3 +28,7 @@ This directory contains model- and version-specific guides. A guide may be added
 - [Practical workflow](../../JAILBREAK-WORKFLOW.md)
 
 A version-range match is not proof that Apple is still signing that version or that it can be installed. Do not recommend downgrades without separately verifying signing and device-specific feasibility.
+
+---
+
+**iDevice Lab · JaysonTech45** — Project creator, owner, and maintainer: **JaysonTech45**.
