@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10131a">
+<title>iDevice Lab — Jailbreak Compatibility</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui,sans-serif;background:#10131a;color:#edf1f7}
+*{box-sizing:border-box}body{max-width:820px;margin:0 auto;padding:24px 18px 48px}
+header{margin:14px 0 24px}h1{font-size:clamp(1.8rem,6vw,2.5rem);margin:.35em 0}
+h2{font-size:1.15rem}p{color:#b6c1d2;line-height:1.55}.tag{display:inline-block;padding:5px 10px;border-radius:99px;background:#354156;color:#dce7ff;font-size:.8rem;font-weight:700}
+.panel{background:#1b2230;border:1px solid #303b4e;border-radius:16px;padding:20px;margin:16px 0}
+label{display:block;font-weight:650;margin:14px 0 7px}
+select,input{width:100%;padding:13px;border-radius:10px;border:1px solid #46536a;background:#111722;color:#fff;font:inherit}
+button{margin-top:18px;width:100%;padding:13px;border:0;border-radius:10px;background:#77a9ff;color:#08101d;font-weight:750;font-size:1rem}
+#result{margin-top:18px;padding:16px;border-radius:12px;background:#111722;border:1px solid #46536a;line-height:1.5}
+a{color:#9fc2ff}li{margin:8px 0;color:#c5cfdd}.foot{font-size:.88rem}
+nav{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0}
+.status{font-weight:750;letter-spacing:.02em}.muted{color:#9eabc0}
+</style>
+</head>
+<body>
+<header><span class="tag">iDevice Lab · Research build</span><h1>Jailbreak Compatibility Checker</h1>
+<p>Check the published research record for your iPhone and iOS version. This site is informational only: it does not download tools, install apps, or jailbreak your device.</p></header>
+<section class="panel">
+<h2>Check your device</h2>
+<label for="device">iPhone model</label><select id="device"><option value="">Loading device inventory…</option></select>
+<label for="ios">Exact iOS version</label><input id="ios" type="text" inputmode="decimal" placeholder="Example: 17.3.1">
+<button id="check" type="button">Check compatibility</button>
+<div id="result" aria-live="polite">Loading the source-backed device database…</div>
+</section>
+<section class="panel">
+<h2>Guides and safety</h2>
+<nav>
+<a href="./guides/dopamine.md">Dopamine guide</a>
+<a href="./guides/safety-recovery.md">Backup &amp; recovery</a>
+<a href="./guides/troubleshooting.md">Troubleshooting</a>
+<a href="./data/device-compatibility.json">Database JSON</a>
+</nav>
+<p class="foot">A verified range match is not a guarantee for every build. Apple signing and downgrade availability are separate. Never update or restore solely to attempt a jailbreak.</p>
+</section>
+<p class="foot">Use only on devices you own or are explicitly authorized to modify. iDevice Lab does not provide Activation Lock, passcode, MDM, or ownership-control bypasses. Sources: <a href="https://github.com/opa334/Dopamine">Dopamine project</a> · <a href="https://ios.cfw.guide/installing-dopamine/">iOS Guide</a>.</p>
+<script>
+const DATA_URL="./data/device-compatibility.json";
+const select=document.querySelector("#device");
+const input=document.querySelector("#ios");
+const output=document.querySelector("#result");
+let database=null;
+function versionParts(v){if(!/^\\d+(?:\\.\\d+){1,2}$/.test(v))return null;return v.split(".").map(Number)}
+function compare(a,b){const x=versionParts(a),y=versionParts(b);if(!x||!y)return NaN;for(let i=0;i<3;i++){const d=(x[i]||0)-(y[i]||0);if(d)return d}return 0}
+function addText(parent,tag,txt,cls){const el=document.createElement(tag);el.textContent=txt;if(cls)el.className=cls;parent.append(el);return el}
+function render(){
+ const name=select.value,version=input.value.trim();
+ const device=database.devices.find(d=>d.marketing_name===name);
+ output.replaceChildren();
+ if(!device){addText(output,"p","Choose an iPhone model.");return}
+ addText(output,"strong",device.marketing_name+" · "+device.chip_family);
+ const ranges=(device.ios_compatibility||[]).filter(r=>r.status==="verified"&&r.tool==="Dopamine");
+ if(device.research_status==="unknown"||!ranges.length){
+   addText(output,"p","UNKNOWN / NOT VERIFIED","status");
+   addText(output,"p","No verified Dopamine compatibility range is recorded for this model. Do not treat this as proof that no research exists.");
+ }else if(!version){
+   addText(output,"p","Enter your exact iOS version to compare it with the published ranges.");
+ }else{
+   const v=versionParts(version);
+   if(!v){addText(output,"p","Invalid version format. Use a version such as 17.3.1.","status");}
+   else{
+     const match=ranges.find(r=>{const parts=r.version.split(/[–-]/);return parts.length===2&&compare(version,parts[0])>=0&&compare(version,parts[1])<=0});
+     addText(output,"p",match?"VERIFIED DOPAMINE RANGE MATCH":"NO VERIFIED DOPAMINE MATCH","status");
+     addText(output,"p",match?match.finding:"The entered version is outside the verified Dopamine ranges recorded for this model.");
+   }
+ }
+ addText(output,"p","Published Dopamine ranges: "+(ranges.length?ranges.map(r=>r.version).join("; "):"None recorded."));
+ if(device.notes)addText(output,"p",device.notes);
+ addText(output,"p","A range match is not a guarantee for every build and does not mean you can downgrade to that version. Check the live official guide and Apple signing separately.","muted");
+ const sources=[...new Set(ranges.flatMap(r=>r.sources||[]))];
+ sources.forEach(url=>{const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=url.includes("github.com")?"Official Dopamine project":"iOS Guide";output.append(document.createTextNode(" "));output.append(a)});
+}
+async function start(){
+ try{
+  const response=await fetch(DATA_URL,{cache:"no-store"});
+  if(!response.ok)throw new Error("Database request failed");
+  database=await response.json();
+  select.replaceChildren();
+  database.devices.forEach(d=>{const o=document.createElement("option");o.value=d.marketing_name;o.textContent=d.marketing_name;select.append(o)});
+  const preferred=database.devices.find(d=>d.marketing_name==="iPhone 15 Pro Max");
+  if(preferred)select.value=preferred.marketing_name;
+  output.textContent="Database loaded. Enter your iOS version and check.";
+ }catch(e){output.textContent="Could not load the compatibility database. Open the JSON database link or try again later."}
+}
+document.querySelector("#check").addEventListener("click",render);
+select.addEventListener("change",render);
+input.addEventListener("keydown",e=>{if(e.key==="Enter")render()});
+start();
+</script>
+</body></html>
