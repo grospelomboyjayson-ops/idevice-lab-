@@ -32,6 +32,8 @@
       "app",
       "dmg"
     ],
-    "icon": []
+    "icon": [
+      "icons/icon.png"
+    ]
   }
 }
