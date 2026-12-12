@@ -1,5 +1,9 @@
 # Dopamine — Guided Installation
 
+**Created by JaysonTech45 · iDevice Lab**  
+Project owner and maintainer: **JaysonTech45**.
+
+
 **Official project:** https://github.com/opa334/Dopamine  
 **Official download page:** https://ellekit.space/dopamine/  
 **Maintainer-aligned installation guide:** https://ios.cfw.guide/installing-dopamine/
@@ -66,3 +70,7 @@ Do not erase, restore, update or run a “jailbreak remover” from an unknown s
 - Dopamine installation: https://ios.cfw.guide/installing-dopamine/
 - Dopamine TrollStore installation: https://ios.cfw.guide/installing-dopamine-trollstore/
 - Official project download: https://ellekit.space/dopamine/
+
+---
+
+**iDevice Lab · JaysonTech45** — Project creator, owner, and maintainer: **JaysonTech45**.
