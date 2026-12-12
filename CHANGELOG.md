@@ -13,3 +13,9 @@ All notable project changes are recorded here.
 - Added a device identification guide for model identifier, iOS version, and build number.
 - Added an optional build-number reference field to the web checker.
 - Clarified that individual build numbers are not yet independently validated.
+
+## 0.3.0 — Desktop application prototype
+- Added a Tauri 2 + TypeScript desktop app scaffold targeting Windows and macOS.
+- Added a JaysonTech45-branded overview interface and manual device information form.
+- Documented host prerequisites, development commands, packaging targets, and next milestones.
+- Clarified that USB detection and jailbreak execution are not implemented yet.
