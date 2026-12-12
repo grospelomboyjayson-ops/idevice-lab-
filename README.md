@@ -21,17 +21,19 @@ This project does not build tools to bypass iCloud Activation Lock, passcodes, M
 ```
 README.md
 PROJECT-GOALS.md
+JAILBREAK-WORKFLOW.md
 CHANGELOG.md
 documentation/
-  DEVICE-IDENTIFICATION.md
-  RESEARCH-METHOD.md
 database/
   device-compatibility.json
 tools/
   compatibility-checker/
-    README.md
+  jailbreak-guides/
+docs/
+  index.html
+  data/device-compatibility.json
+  guides/
 tests/
-  README.md
 ```
 
 ## Current environment
@@ -41,7 +43,9 @@ Initial work is designed around an iPhone-only setup: planning, documentation, s
 1. Read [Project Goals](PROJECT-GOALS.md).
 2. Follow the [Research Method](documentation/RESEARCH-METHOD.md).
 3. Review the [Device Identification guide](documentation/DEVICE-IDENTIFICATION.md).
-4. Inspect the initial [device compatibility data](database/device-compatibility.json).
+4. Open the [web compatibility checker](docs/index.html) or inspect the [device compatibility data](database/device-compatibility.json).
+5. Read the [Dopamine guide](docs/guides/dopamine.md), [safety checklist](docs/guides/safety-recovery.md), and [troubleshooting guide](docs/guides/troubleshooting.md).
+6. To publish the mobile-friendly site, configure GitHub Pages to deploy branch `main` from folder `/docs` (see [Pages setup](docs/README.md)).
 
 ## Research quality
 Do not claim compatibility without a source. Each entry must state the exact device/software combination, source URL, date checked, and evidence status.
