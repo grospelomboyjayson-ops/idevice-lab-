@@ -12,7 +12,8 @@ Research iPhone hardware and iOS security, maintain a sourced public compatibili
 ## Project modules
 - **Practical jailbreak workflow:** eligibility checks, official-source procedures, safety and recovery.
 - **Guided installation:** Dopamine guide with official references and version-dependent route warnings.
-- **Static site:** mobile-friendly compatibility checker and guides under `docs/` (enable GitHub Pages from the `/docs` folder).
+- **Static site:** mobile-friendly compatibility checker and guides under `docs/` (published with GitHub Pages from the `/docs` folder).
+- **Desktop app (planned):** cross-platform Windows and macOS application; see [Desktop App Roadmap](DESKTOP-APP-ROADMAP.md) and [desktop development notes](desktop/README.md).
 - **Device research:** model, hardware family, and iOS version records.
 - **Compatibility database:** source-backed public jailbreak compatibility claims, with uncertainty clearly labeled.
 - **Compatibility checker:** read-only lookup tool; unknown results remain unknown.
