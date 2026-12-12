@@ -1,5 +1,9 @@
 # iDevice Lab
 
+**Created by JaysonTech45 · Project owner and maintainer**  
+All project branding, ownership, and creator credit: **JaysonTech45**.  
+
+
 Independent iOS security research workspace.
 
 ## Mission
@@ -49,3 +53,7 @@ Initial work is designed around an iPhone-only setup: planning, documentation, s
 
 ## Research quality
 Do not claim compatibility without a source. Each entry must state the exact device/software combination, source URL, date checked, and evidence status.
+
+---
+
+**iDevice Lab is a JaysonTech45 project.** Project creator, owner, and maintainer: **JaysonTech45**.
