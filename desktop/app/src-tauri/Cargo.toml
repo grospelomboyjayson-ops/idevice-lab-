@@ -1,0 +1,16 @@
+[package]
+name = "jaysontec45-idevice-lab"
+version = "0.1.0"
+description = "JaysonTech45 iDevice Lab desktop companion"
+authors = ["JaysonTech45"]
+edition = "2021"
+
+[lib]
+name = "idevice_lab_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
