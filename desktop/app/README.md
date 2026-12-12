@@ -49,3 +49,10 @@ Tauri produces platform-specific artifacts. Build Windows installers on a Window
 4. Guided, user-confirmed workflows for specifically verified combinations.
 
 USB communication and jailbreak workflows are not implemented yet.
+
+
+## USB detection (initial read-only integration)
+
+The desktop app now includes a USB scan command that calls the upstream idevice_id and ideviceinfo utilities from libimobiledevice. Install libimobiledevice using a trusted package source before scanning. The app displays only ProductType, ProductVersion, and BuildVersion; it does not display or persist UDIDs. Unlock the phone and approve the iOS Trust prompt when asked. No trust/pairing bypass is implemented.
+
+Windows USB support remains experimental and must be validated with physical devices and the current Apple device driver stack. If the utilities are missing, the app displays an installation error. This integration has not yet been compiled or hardware-tested.
