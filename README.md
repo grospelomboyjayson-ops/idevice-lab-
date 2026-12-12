@@ -1,2 +1,44 @@
-# idevice-lab-
-Independent iOS Security Research
+# iDevice Lab
+
+Independent iOS security research workspace.
+
+## Mission
+Research iPhone hardware and iOS security, maintain a sourced public compatibility database, and build read-only diagnostic and compatibility tools for devices the owner is authorized to examine.
+
+## Project modules
+- **Device research:** model, hardware family, and iOS version records.
+- **Compatibility database:** source-backed public jailbreak compatibility claims, with uncertainty clearly labeled.
+- **Compatibility checker:** read-only lookup tool; unknown results remain unknown.
+- **Documentation:** research methods, device identification, and safe diagnostics.
+
+## Safety boundaries
+This project does not build tools to bypass iCloud Activation Lock, passcodes, MDM, or other access controls. It does not collect serial numbers, IMEI, Apple IDs, passcodes, or recovery credentials. Work is limited to devices the owner is authorized to examine.
+
+## Repository layout
+```
+README.md
+PROJECT-GOALS.md
+CHANGELOG.md
+documentation/
+  DEVICE-IDENTIFICATION.md
+  RESEARCH-METHOD.md
+database/
+  device-compatibility.json
+tools/
+  compatibility-checker/
+    README.md
+tests/
+  README.md
+```
+
+## Current environment
+Initial work is designed around an iPhone-only setup: planning, documentation, structured research data, and lightweight web-based development. Advanced iOS security analysis may later require a Mac or Linux computer.
+
+## Getting started
+1. Read [Project Goals](PROJECT-GOALS.md).
+2. Follow the [Research Method](documentation/RESEARCH-METHOD.md).
+3. Review the [Device Identification guide](documentation/DEVICE-IDENTIFICATION.md).
+4. Inspect the initial [device compatibility data](database/device-compatibility.json).
+
+## Research quality
+Do not claim compatibility without a source. Each entry must state the exact device/software combination, source URL, date checked, and evidence status.
