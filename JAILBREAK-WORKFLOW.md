@@ -1,5 +1,9 @@
 # Practical Jailbreak Workflow
 
+**Created by JaysonTech45 · iDevice Lab**  
+Project owner and maintainer: **JaysonTech45**.
+
+
 ## Purpose
 iDevice Lab is a research and guided-workflow project for jailbreaking iPhones the user owns or is authorized to modify, using publicly documented tools and verified device/software compatibility.
 
@@ -35,3 +39,7 @@ A version-range match is not proof that Apple is still signing that version or t
 
 ## Safety boundary
 This project does not provide instructions or tools to bypass Activation Lock, passcodes, MDM, account protections, or ownership controls. It does not assist with unauthorized access to devices or accounts.
+
+---
+
+**iDevice Lab · JaysonTech45** — Project creator, owner, and maintainer: **JaysonTech45**.
