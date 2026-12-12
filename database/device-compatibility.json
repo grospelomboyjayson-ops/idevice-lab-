@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "last_reviewed": "2026-12-12",
-  "coverage_note": "Dopamine compatibility ranges are sourced from the official project and iOS Guide. Model ranges are not a promise that an older iOS version can be installed; Apple signing status is separate. Unknown entries require device-specific research.",
+  "coverage_note": "Dopamine compatibility ranges are sourced from the official project and iOS Guide. A12/A13 devices have additional published ranges through 18.7.1 and 26.0–26.0.1; other supported devices are limited to 15.0–17.3.1 within their shipped-version constraints. Model ranges are not a promise that an older iOS version can be installed; Apple signing status is separate. Unknown entries require device-specific research. Future or unconfirmed model labels are placeholders only.",
   "devices": [
     {
       "marketing_name": "iPhone XS",
@@ -646,10 +646,10 @@
       "hardware_identifier": null,
       "ios_compatibility": [
         {
-          "version": "27.2",
-          "status": "unsupported",
-          "tool": "None verified",
-          "finding": "Outside the published Dopamine range; no verified public jailbreak identified for this exact device and iOS version.",
+          "version": "17.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "The official Dopamine project publishes support for iOS 15.0–17.3.1 on arm64e devices. iPhone 15 Pro Max shipped with iOS 17.0; this is the applicable published range. iOS 27.2 is outside this range.",
           "sources": [
             "https://github.com/opa334/Dopamine",
             "https://ios.cfw.guide/installing-dopamine/"
@@ -659,7 +659,7 @@
       ],
       "research_status": "verified",
       "sources": [],
-      "notes": "A17 Pro. iOS 27.2 is outside Dopamine's published support range. This does not imply the device can be downgraded to an older version; restore availability depends on Apple's signing."
+      "notes": "For this A17 Pro device, the published Dopamine range is 17.0–17.3.1. iOS 27.2 has no verified public Dopamine match in this project. Do not infer downgrade availability; Apple signing is separate."
     },
     {
       "marketing_name": "iPhone 16",
