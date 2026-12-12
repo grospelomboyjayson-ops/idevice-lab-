@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "last_reviewed": null,
+  "devices": [
+    {
+      "marketing_name": "iPhone 15",
+      "hardware_identifier": null,
+      "chip_family": "A16",
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Populate only from primary or clearly attributable sources."
+    },
+    {
+      "marketing_name": "iPhone 15 Plus",
+      "hardware_identifier": null,
+      "chip_family": "A16",
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Populate only from primary or clearly attributable sources."
+    },
+    {
+      "marketing_name": "iPhone 15 Pro",
+      "hardware_identifier": null,
+      "chip_family": "A17 Pro",
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Populate only from primary or clearly attributable sources."
+    },
+    {
+      "marketing_name": "iPhone 15 Pro Max",
+      "hardware_identifier": null,
+      "chip_family": "A17 Pro",
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Populate only from primary or clearly attributable sources."
+    }
+  ]
+}
