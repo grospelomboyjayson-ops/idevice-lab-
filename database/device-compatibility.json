@@ -1,42 +1,346 @@
 {
   "schema_version": 1,
-  "last_reviewed": null,
+  "last_reviewed": "2026-12-12",
+  "coverage_note": "Inventory spans iPhone XS generation through current models listed here. Jailbreak compatibility is intentionally unknown until researched for an exact device and iOS version.",
   "devices": [
     {
-      "marketing_name": "iPhone 15",
+      "marketing_name": "iPhone XS",
+      "chip_family": "A12 Bionic",
       "hardware_identifier": null,
-      "chip_family": "A16",
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Populate only from primary or clearly attributable sources."
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone XS Max",
+      "chip_family": "A12 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone XR",
+      "chip_family": "A12 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 11",
+      "chip_family": "A13 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 11 Pro",
+      "chip_family": "A13 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 11 Pro Max",
+      "chip_family": "A13 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone SE (2nd generation)",
+      "chip_family": "A13 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 12 mini",
+      "chip_family": "A14 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 12",
+      "chip_family": "A14 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 12 Pro",
+      "chip_family": "A14 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 12 Pro Max",
+      "chip_family": "A14 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 13 mini",
+      "chip_family": "A15 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 13",
+      "chip_family": "A15 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 13 Pro",
+      "chip_family": "A15 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 13 Pro Max",
+      "chip_family": "A15 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone SE (3rd generation)",
+      "chip_family": "A15 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 14",
+      "chip_family": "A15 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 14 Plus",
+      "chip_family": "A15 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 14 Pro",
+      "chip_family": "A16 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 14 Pro Max",
+      "chip_family": "A16 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 15",
+      "chip_family": "A16 Bionic",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
     },
     {
       "marketing_name": "iPhone 15 Plus",
+      "chip_family": "A16 Bionic",
       "hardware_identifier": null,
-      "chip_family": "A16",
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Populate only from primary or clearly attributable sources."
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
     },
     {
       "marketing_name": "iPhone 15 Pro",
-      "hardware_identifier": null,
       "chip_family": "A17 Pro",
+      "hardware_identifier": null,
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Populate only from primary or clearly attributable sources."
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
     },
     {
       "marketing_name": "iPhone 15 Pro Max",
-      "hardware_identifier": null,
       "chip_family": "A17 Pro",
+      "hardware_identifier": null,
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Populate only from primary or clearly attributable sources."
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 16",
+      "chip_family": "A18",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 16 Plus",
+      "chip_family": "A18",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 16 Pro",
+      "chip_family": "A18 Pro",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 16 Pro Max",
+      "chip_family": "A18 Pro",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 16e",
+      "chip_family": "A18",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 17",
+      "chip_family": "A19",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone Air",
+      "chip_family": "A19 Pro",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 17 Pro",
+      "chip_family": "A19 Pro",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 17 Pro Max",
+      "chip_family": "A19 Pro",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 17e",
+      "chip_family": "A19",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [],
+      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+    },
+    {
+      "marketing_name": "iPhone 18 Pro",
+      "chip_family": "A20 Pro",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [
+        "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+      ],
+      "notes": "Apple announced this model in September 2026. Jailbreak compatibility remains unverified."
+    },
+    {
+      "marketing_name": "iPhone 18 Pro Max",
+      "chip_family": "A20 Pro",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [
+        "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+      ],
+      "notes": "Apple announced this model in September 2026. Jailbreak compatibility remains unverified."
+    },
+    {
+      "marketing_name": "iPhone Duo",
+      "chip_family": "A20 Pro",
+      "hardware_identifier": null,
+      "ios_compatibility": [],
+      "research_status": "unknown",
+      "sources": [
+        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/"
+      ],
+      "notes": "Apple announced iPhone Duo as its first foldable iPhone in September 2026. Jailbreak compatibility remains unverified."
     }
   ]
 }
