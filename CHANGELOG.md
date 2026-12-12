@@ -19,3 +19,4 @@ All notable project changes are recorded here.
 - Added a JaysonTech45-branded overview interface and manual device information form.
 - Documented host prerequisites, development commands, packaging targets, and next milestones.
 - Clarified that USB detection and jailbreak execution are not implemented yet.
+\n## 0.4.0 — Desktop application core modules\n- Bundled the source-backed 37-device compatibility database.\n- Added model/version compatibility checks and explicit exact-build limitations.\n- Added device details, official jailbreak method catalog, read-only diagnostics, and safety/recovery panels.\n- USB detection and jailbreak execution remain unimplemented.\n
