@@ -26,12 +26,14 @@ nav{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0}
 <h2>Check your device</h2>
 <label for="device">iPhone model</label><select id="device"><option value="">Loading device inventory…</option></select>
 <label for="ios">Exact iOS version</label><input id="ios" type="text" inputmode="decimal" placeholder="Example: 17.3.1">
+<label for="build">iOS build number (optional)</label><input id="build" type="text" placeholder="Example: 21D50">
 <button id="check" type="button">Check compatibility</button>
 <div id="result" aria-live="polite">Loading the source-backed device database…</div>
 </section>
 <section class="panel">
 <h2>Guides and safety</h2>
 <nav>
+<a href="./guides/device-identification.md">Find model &amp; build</a>
 <a href="./guides/dopamine.md">Dopamine guide</a>
 <a href="./guides/safety-recovery.md">Backup &amp; recovery</a>
 <a href="./guides/troubleshooting.md">Troubleshooting</a>
@@ -72,7 +74,7 @@ function render(){
  }
  addText(output,"p","Published Dopamine ranges: "+(ranges.length?ranges.map(r=>r.version).join("; "):"None recorded."));
  if(device.notes)addText(output,"p",device.notes);
- addText(output,"p","A range match is not a guarantee for every build and does not mean you can downgrade to that version. Check the live official guide and Apple signing separately.","muted");
+ addText(output,"p","A range match is not a guarantee for every build and does not mean you can downgrade to that version. Check the live official guide and Apple signing separately.","muted");\n if(build)addText(output,"p","Build entered: "+build+". This build number is displayed for reference only; the database does not yet verify individual build numbers.","muted");
  const sources=[...new Set(ranges.flatMap(r=>r.sources||[]))];
  sources.forEach(url=>{const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=url.includes("github.com")?"Official Dopamine project":"iOS Guide";output.append(document.createTextNode(" "));output.append(a)});
 }
@@ -90,7 +92,7 @@ async function start(){
 }
 document.querySelector("#check").addEventListener("click",render);
 select.addEventListener("change",render);
-input.addEventListener("keydown",e=>{if(e.key==="Enter")render()});
+input.addEventListener("keydown",e=>{if(e.key==="Enter")render()});\ndocument.querySelector("#build").addEventListener("keydown",e=>{if(e.key==="Enter")render()});
 start();
 </script>
 <footer class="foot" style="margin-top:28px;padding-top:16px;border-top:1px solid #303b4e">© 2026 <strong>JaysonTech45</strong> · iDevice Lab. Project created, owned and maintained by JaysonTech45.</footer>
