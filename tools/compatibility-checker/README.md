@@ -1,14 +1,14 @@
-# Compatibility Checker — Prototype Plan
+# Compatibility Checker
 
-## Purpose
-Create a read-only tool that accepts a marketing device name and iOS version, then looks up matching research records in `database/device-compatibility.json`.
+The checker is a read-only browser tool. It loads the source-backed database from `../../database/device-compatibility.json` and compares an entered iOS version against verified Dopamine ranges.
 
-## First release
-- Accept device name and iOS version as user-entered text.
-- Display matching records and their evidence status.
-- Show source links and last-checked dates.
-- Return **Unknown / not researched** when no exact evidence exists.
-- Do not install profiles, run exploits, modify device settings, or request sensitive identifiers.
+## Run locally
+Open `index.html` from a local web server or GitHub Pages. Browsers may block `fetch()` from a file opened directly with a `file://` URL.
 
-## Current status
-Planning only. Implementation begins after the data schema and evidence rules are reviewed.
+## Important limits
+- A range match is not a guarantee for every build.
+- It does not check Apple signing status, downgrade feasibility, or device-specific build identifiers.
+- UNKNOWN means no verified range is recorded; do not treat it as a supported result.
+- The checker does not install or run jailbreak tools.
+
+For full procedures, use the [Dopamine guide](../../docs/guides/dopamine.md) and current official tool documentation.
