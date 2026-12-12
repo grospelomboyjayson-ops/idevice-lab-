@@ -6,6 +6,9 @@ Independent iOS security research workspace.
 Research iPhone hardware and iOS security, maintain a sourced public compatibility database, and build read-only diagnostic and compatibility tools for devices the owner is authorized to examine.
 
 ## Project modules
+- **Practical jailbreak workflow:** eligibility checks, official-source procedures, safety and recovery.
+- **Guided installation:** Dopamine guide with official references and version-dependent route warnings.
+- **Static site:** mobile-friendly compatibility checker and guides under `docs/` (enable GitHub Pages from the `/docs` folder).
 - **Device research:** model, hardware family, and iOS version records.
 - **Compatibility database:** source-backed public jailbreak compatibility claims, with uncertainty clearly labeled.
 - **Compatibility checker:** read-only lookup tool; unknown results remain unknown.
