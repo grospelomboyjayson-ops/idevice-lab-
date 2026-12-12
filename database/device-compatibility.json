@@ -214,10 +214,22 @@
       "marketing_name": "iPhone 15 Pro Max",
       "chip_family": "A17 Pro",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "27.2",
+          "status": "unsupported",
+          "finding": "No verified public jailbreak tool is listed for iOS 27.2 on this device as of 2026-12-12. Private demonstrations on earlier iOS 27 builds do not establish public compatibility.",
+          "sources": [
+            "https://theapplewiki.com/wiki/jailbreak/27.x",
+            "https://updateornot.com/ios/27-2/",
+            "https://www.tenorshare.com/ios-27/ios-27-2-jailbreak.html"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "partially_researched",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "A17 Pro (iPhone16,2). iOS 27.2 checked: no verified public jailbreak tool found as of 2026-12-12. Recheck before making any decision; avoid unofficial one-click profiles or sites requesting Apple ID credentials."
     },
     {
       "marketing_name": "iPhone 16",
