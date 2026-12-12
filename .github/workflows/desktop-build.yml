@@ -30,6 +30,15 @@ jobs:
       - name: Build frontend
         working-directory: desktop/app
         run: npm run build
+      - name: Prepare Windows bundle icons
+        if: runner.os == 'Windows'
+        shell: pwsh
+        working-directory: desktop/app
+        run: |
+          $ico = Get-Content "src-tauri/icons/icon.ico.base64" -Raw
+          [IO.File]::WriteAllBytes("src-tauri/icons/icon.ico", [Convert]::FromBase64String($ico.Trim()))
+          $png = Get-Content "src-tauri/icons/icon.png.base64" -Raw
+          [IO.File]::WriteAllBytes("src-tauri/icons/icon.png", [Convert]::FromBase64String($png.Trim()))
       - name: Build native desktop bundles
         working-directory: desktop/app
         run: npm run tauri build
