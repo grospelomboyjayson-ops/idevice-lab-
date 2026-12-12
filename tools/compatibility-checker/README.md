@@ -1,5 +1,9 @@
 # Compatibility Checker
 
+**Created by JaysonTech45 · iDevice Lab**  
+Project owner and maintainer: **JaysonTech45**.
+
+
 The checker is a read-only browser tool. It loads the source-backed database from `../../database/device-compatibility.json` and compares an entered iOS version against verified Dopamine ranges.
 
 ## Run locally
@@ -12,3 +16,7 @@ Open `index.html` from a local web server or GitHub Pages. Browsers may block `f
 - The checker does not install or run jailbreak tools.
 
 For full procedures, use the [Dopamine guide](../../docs/guides/dopamine.md) and current official tool documentation.
+
+---
+
+**iDevice Lab · JaysonTech45** — Project creator, owner, and maintainer: **JaysonTech45**.
