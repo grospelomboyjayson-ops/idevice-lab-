@@ -2,26 +2,25 @@
 
 This directory contains model- and version-specific guides. A guide may be added only after checking the tool maintainer's current documentation and confirming the exact device/software scope.
 
-## Current verified public tool families
+## Current tool families
 
 ### Dopamine
 - Official project: https://github.com/opa334/Dopamine
+- Official download page: https://ellekit.space/dopamine/
 - Current installation guide: https://ios.cfw.guide/installing-dopamine/
-- Compatibility is chip- and iOS-version-dependent. Do not treat all iPhones in a model family as supported.
-- For A12/A13 devices, the published range differs from A14 and newer devices. Always verify the exact combination against the current official documentation before proceeding.
+- Guided iDevice Lab walkthrough: [docs/guides/dopamine.md](../../docs/guides/dopamine.md)
+- Published support is chip- and iOS-version-dependent. All devices on 15.0–17.3.1 are covered by the project's arm64e/arm64 scope, subject to the device's shipped iOS version; A12/A13 additionally have published ranges 17.4–18.7.1 and 26.0–26.0.1.
+- Dopamine is semi-untethered; after a full reboot, the jailbreak app must be run again.
 
 ### palera1n
 - Official project: https://github.com/palera1n/palera1n
 - Official documentation: https://docs.palera.in/installing-palera1n/
-- Hardware support is limited to checkm8-compatible A8–A11 devices; it does not cover iPhone XS and newer.
+- Hardware support is A8–A11, up to iPhone X. It does not cover iPhone XS and newer.
+- A11 devices have important passcode/SEP restrictions. Read the current official guide before attempting anything.
 
-## Guide publishing checklist
-- [ ] Exact iPhone model and chip listed
-- [ ] Exact iOS version/build scope verified
-- [ ] Official tool repository linked
-- [ ] Official installation guide linked
-- [ ] Host computer and cable requirements stated
-- [ ] Passcode / SEP / data-erasure caveats checked against current documentation
-- [ ] Backup and recovery warnings included
-- [ ] Last-checked date recorded
-- [ ] No Activation Lock, passcode, MDM, or ownership-control bypass instructions
+## Safety and verification
+- [Backup and recovery checklist](../../docs/guides/safety-recovery.md)
+- [Troubleshooting](../../docs/guides/troubleshooting.md)
+- [Practical workflow](../../JAILBREAK-WORKFLOW.md)
+
+A version-range match is not proof that Apple is still signing that version or that it can be installed. Do not recommend downgrades without separately verifying signing and device-specific feasibility.
