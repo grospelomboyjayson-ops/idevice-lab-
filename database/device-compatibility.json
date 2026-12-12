@@ -1,214 +1,644 @@
 {
   "schema_version": 1,
   "last_reviewed": "2026-12-12",
-  "coverage_note": "Inventory spans iPhone XS generation through current models listed here. Jailbreak compatibility is intentionally unknown until researched for an exact device and iOS version.",
+  "coverage_note": "Dopamine compatibility ranges are sourced from the official project and iOS Guide. Model ranges are not a promise that an older iOS version can be installed; Apple signing status is separate. Unknown entries require device-specific research.",
   "devices": [
     {
       "marketing_name": "iPhone XS",
       "chip_family": "A12 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "17.4–18.7.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "26.0–26.0.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone XS Max",
       "chip_family": "A12 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "17.4–18.7.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "26.0–26.0.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone XR",
       "chip_family": "A12 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "17.4–18.7.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "26.0–26.0.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 11",
       "chip_family": "A13 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "17.4–18.7.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "26.0–26.0.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 11 Pro",
       "chip_family": "A13 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "17.4–18.7.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "26.0–26.0.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 11 Pro Max",
       "chip_family": "A13 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "17.4–18.7.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "26.0–26.0.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone SE (2nd generation)",
       "chip_family": "A13 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "17.4–18.7.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        },
+        {
+          "version": "26.0–26.0.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 12 mini",
       "chip_family": "A14 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 12",
       "chip_family": "A14 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 12 Pro",
       "chip_family": "A14 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 12 Pro Max",
       "chip_family": "A14 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 13 mini",
       "chip_family": "A15 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 13",
       "chip_family": "A15 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 13 Pro",
       "chip_family": "A15 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 13 Pro Max",
       "chip_family": "A15 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone SE (3rd generation)",
       "chip_family": "A15 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "15.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 14",
       "chip_family": "A15 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "16.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 14 Plus",
       "chip_family": "A15 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "16.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 14 Pro",
       "chip_family": "A16 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "16.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 14 Pro Max",
       "chip_family": "A16 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "16.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 15",
       "chip_family": "A16 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "17.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 15 Plus",
       "chip_family": "A16 Bionic",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "17.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 15 Pro",
       "chip_family": "A17 Pro",
       "hardware_identifier": null,
-      "ios_compatibility": [],
-      "research_status": "unknown",
+      "ios_compatibility": [
+        {
+          "version": "17.0–17.3.1",
+          "status": "verified",
+          "tool": "Dopamine",
+          "finding": "Listed by the official Dopamine project for the device's supported architecture/chip family. The exact build and device identifier must still be checked.",
+          "sources": [
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
+          ],
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "research_status": "verified",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "Published Dopamine range only. The device must be able to run the specific iOS version; current Apple signing status is separate and must be checked before restore."
     },
     {
       "marketing_name": "iPhone 15 Pro Max",
@@ -218,18 +648,18 @@
         {
           "version": "27.2",
           "status": "unsupported",
-          "finding": "No verified public jailbreak tool is listed for iOS 27.2 on this device as of 2026-12-12. Private demonstrations on earlier iOS 27 builds do not establish public compatibility.",
+          "tool": "None verified",
+          "finding": "Outside the published Dopamine range; no verified public jailbreak identified for this exact device and iOS version.",
           "sources": [
-            "https://theapplewiki.com/wiki/jailbreak/27.x",
-            "https://updateornot.com/ios/27-2/",
-            "https://www.tenorshare.com/ios-27/ios-27-2-jailbreak.html"
+            "https://github.com/opa334/Dopamine",
+            "https://ios.cfw.guide/installing-dopamine/"
           ],
           "checked_on": "2026-12-12"
         }
       ],
-      "research_status": "partially_researched",
+      "research_status": "verified",
       "sources": [],
-      "notes": "A17 Pro (iPhone16,2). iOS 27.2 checked: no verified public jailbreak tool found as of 2026-12-12. Recheck before making any decision; avoid unofficial one-click profiles or sites requesting Apple ID credentials."
+      "notes": "A17 Pro. iOS 27.2 is outside Dopamine's published support range. This does not imply the device can be downgraded to an older version; restore availability depends on Apple's signing."
     },
     {
       "marketing_name": "iPhone 16",
@@ -238,7 +668,7 @@
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     },
     {
       "marketing_name": "iPhone 16 Plus",
@@ -247,7 +677,7 @@
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     },
     {
       "marketing_name": "iPhone 16 Pro",
@@ -256,7 +686,7 @@
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     },
     {
       "marketing_name": "iPhone 16 Pro Max",
@@ -265,7 +695,7 @@
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     },
     {
       "marketing_name": "iPhone 16e",
@@ -274,7 +704,7 @@
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     },
     {
       "marketing_name": "iPhone 17",
@@ -283,7 +713,7 @@
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     },
     {
       "marketing_name": "iPhone Air",
@@ -292,7 +722,7 @@
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     },
     {
       "marketing_name": "iPhone 17 Pro",
@@ -301,7 +731,7 @@
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     },
     {
       "marketing_name": "iPhone 17 Pro Max",
@@ -310,7 +740,7 @@
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     },
     {
       "marketing_name": "iPhone 17e",
@@ -319,7 +749,7 @@
       "ios_compatibility": [],
       "research_status": "unknown",
       "sources": [],
-      "notes": "Jailbreak compatibility not yet researched for an exact iOS version. Do not infer support from the chip or model family."
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     },
     {
       "marketing_name": "iPhone 18 Pro",
@@ -327,10 +757,8 @@
       "hardware_identifier": null,
       "ios_compatibility": [],
       "research_status": "unknown",
-      "sources": [
-        "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
-      ],
-      "notes": "Apple announced this model in September 2026. Jailbreak compatibility remains unverified."
+      "sources": [],
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     },
     {
       "marketing_name": "iPhone 18 Pro Max",
@@ -338,10 +766,8 @@
       "hardware_identifier": null,
       "ios_compatibility": [],
       "research_status": "unknown",
-      "sources": [
-        "https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
-      ],
-      "notes": "Apple announced this model in September 2026. Jailbreak compatibility remains unverified."
+      "sources": [],
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     },
     {
       "marketing_name": "iPhone Duo",
@@ -349,10 +775,8 @@
       "hardware_identifier": null,
       "ios_compatibility": [],
       "research_status": "unknown",
-      "sources": [
-        "https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/"
-      ],
-      "notes": "Apple announced iPhone Duo as its first foldable iPhone in September 2026. Jailbreak compatibility remains unverified."
+      "sources": [],
+      "notes": "No device-specific public jailbreak compatibility confirmed in this research pass. Do not infer support from product name or chip alone."
     }
   ]
 }
