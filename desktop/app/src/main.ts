@@ -1,68 +1,25 @@
 import "./styles.css";
-
-const app = document.querySelector<HTMLDivElement>("#app");
-
-if (!app) throw new Error("App root element was not found.");
-
-app.innerHTML = `
-  <div class="shell">
-    <aside class="sidebar">
-      <div class="brand"><div class="brand-mark">JL</div><div><strong>iDevice Lab</strong><small>JaysonTech45</small></div></div>
-      <div class="nav-label">WORKSPACE</div>
-      <button class="nav active" data-panel="overview">◈ <span>Overview</span></button>
-      <button class="nav" data-panel="device">▣ <span>Device details</span></button>
-      <button class="nav" data-panel="compatibility">⌁ <span>Compatibility</span></button>
-      <button class="nav" data-panel="methods">⚙ <span>Jailbreak methods</span></button>
-      <div class="sidebar-foot"><span class="dot"></span> Research mode <small>Desktop prototype v0.1.0</small></div>
-    </aside>
-    <main class="main">
-      <header class="topbar"><div><span class="eyebrow">JAYSONTECH45 / DESKTOP</span><h1 id="page-title">Device overview</h1></div><div class="host-pill"><span class="dot"></span> Desktop shell</div></header>
-      <section class="hero">
-        <div><div class="eyebrow">WELCOME TO YOUR WORKSPACE</div><h2>Understand your device.<br><em>Research with confidence.</em></h2><p>Identify your iPhone, review documented compatibility, and follow trusted research sources.</p></div>
-        <div class="hero-chip">iD<span>·</span>L</div>
-      </section>
-      <section class="grid">
-        <article class="card status-card"><div class="card-head"><span>DEVICE CONNECTION</span><span class="tag neutral">NOT CONNECTED</span></div><div class="big-icon">▣</div><h3>No device detected</h3><p>USB detection is not implemented in this prototype yet.</p><button class="secondary" id="device-help">View connection requirements</button></article>
-        <article class="card"><div class="card-head"><span>QUICK IDENTIFICATION</span><span class="tag">MANUAL</span></div><label for="model">iPhone model</label><input id="model" placeholder="e.g. iPhone 15 Pro Max" /><label for="ios">iOS version</label><input id="ios" placeholder="e.g. 27.2" /><label for="build">Build number <small>(optional)</small></label><input id="build" placeholder="e.g. build identifier" /><button class="primary" id="check">Review compatibility</button><div id="result" class="result">Enter your device details to begin. This prototype does not run jailbreaks.</div></article>
-        <article class="card wide"><div class="card-head"><span>RESEARCH PRINCIPLES</span><span class="tag good">SOURCE-BACKED</span></div><div class="principles"><div><b>01</b><strong>Exact device</strong><p>Model and hardware family matter.</p></div><div><b>02</b><strong>Exact software</strong><p>iOS version and build can change support.</p></div><div><b>03</b><strong>Verified sources</strong><p>Unknown means unknown—not supported.</p></div></div></article>
-      </section>
-      <footer>© 2026 JaysonTech45 · iDevice Lab <span>Windows + macOS target</span></footer>
-    </main>
-    <dialog id="help"><div class="dialog-head"><h3>USB connection — planned feature</h3><button id="close-help" aria-label="Close">×</button></div><p>This first prototype does not read connected devices yet. The next development phase will add read-only device identification and pairing checks for supported host systems.</p><p>Never share your passcode, Apple ID, recovery key, serial number, or IMEI in screenshots or support messages.</p></dialog>
-  </div>
-`;
-
-const title = document.querySelector("#page-title");
-document.querySelectorAll<HTMLButtonElement>(".nav").forEach((button) => {
-  button.addEventListener("click", () => {
-    document.querySelectorAll(".nav").forEach((item) => item.classList.remove("active"));
-    button.classList.add("active");
-    const panel = button.dataset.panel;
-    const labels: Record<string, string> = {
-      overview: "Device overview",
-      device: "Device details",
-      compatibility: "Compatibility research",
-      methods: "Jailbreak methods",
-    };
-    if (title) title.textContent = labels[panel || "overview"] || "Device overview";
-    const result = document.querySelector<HTMLDivElement>("#result");
-    if (result && panel !== "overview") result.textContent = "This module is planned. The current build is an interface prototype; no jailbreak or device modification is performed.";
-  });
-});
-
-document.querySelector<HTMLButtonElement>("#check")?.addEventListener("click", () => {
-  const model = (document.querySelector<HTMLInputElement>("#model")?.value || "").trim();
-  const ios = (document.querySelector<HTMLInputElement>("#ios")?.value || "").trim();
-  const build = (document.querySelector<HTMLInputElement>("#build")?.value || "").trim();
-  const result = document.querySelector<HTMLDivElement>("#result");
-  if (!result) return;
-  if (!model || !ios) {
-    result.textContent = "Please enter both an iPhone model and an iOS version.";
-    return;
-  }
-  result.textContent = `Details captured for ${model} · iOS ${ios}${build ? ` · Build ${build}` : ""}. Compatibility database integration is the next milestone; no support decision is made in this prototype.`;
-});
-
-const dialog = document.querySelector<HTMLDialogElement>("#help");
-document.querySelector<HTMLButtonElement>("#device-help")?.addEventListener("click", () => dialog?.showModal());
-document.querySelector<HTMLButtonElement>("#close-help")?.addEventListener("click", () => dialog?.close());
+type Range={version:string;status:string;tool:string;finding:string;sources?:string[]};
+type Device={marketing_name:string;chip_family:string;ios_compatibility:Range[];research_status:string;notes?:string};
+type DB={last_reviewed:string;devices:Device[]};
+const root=document.querySelector<HTMLDivElement>("#app");if(!root)throw Error("Missing app root");
+let db:DB|null=null,view="overview";
+root.innerHTML=`<div class="shell"><aside class="sidebar"><div class="brand"><div class="brand-mark">JL</div><div><strong>iDevice Lab</strong><small>JaysonTech45</small></div></div><div class="nav-label">WORKSPACE</div><button class="nav active" data-v="overview">◈ Overview</button><button class="nav" data-v="device">▣ Device details</button><button class="nav" data-v="compat">⌁ Compatibility</button><button class="nav" data-v="methods">⚙ Official methods</button><button class="nav" data-v="diagnostics">⌕ Diagnostics</button><button class="nav" data-v="safety">♡ Safety & recovery</button><div class="sidebar-foot">● Research mode<small>Desktop prototype v0.2.0</small></div></aside><main class="main"><header class="topbar"><div><span class="eyebrow">JAYSONTECH45 / DESKTOP</span><h1 id="heading">Device overview</h1></div><div class="host-pill">Windows + macOS target</div></header><section class="hero"><div><div class="eyebrow">WELCOME TO YOUR WORKSPACE</div><h2>Understand your device.<br><em>Research with confidence.</em></h2><p>Identify your iPhone, compare documented jailbreak compatibility, and use trusted sources.</p></div><div class="hero-chip">iD·L</div></section><div id="dbstatus" class="notice">Loading device database…</div><section id="panel"></section><footer>© 2026 JaysonTech45 · iDevice Lab <span>No unauthorized access or automatic device changes</span></footer></main></div>`;
+const panel=document.querySelector<HTMLDivElement>("#panel")!,titles:Record<string,string>={overview:"Device overview",device:"Device details",compat:"Compatibility research",methods:"Official jailbreak methods",diagnostics:"Read-only diagnostics",safety:"Safety & recovery"};
+const esc=(s:string)=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]!));
+const parts=(s:string)=>/^\d+(\.\d+){1,2}$/.test(s)?s.split(".").map(Number):null;
+function cmp(a:string,b:string){const x=parts(a),y=parts(b);if(!x||!y)return NaN;for(let i=0;i<3;i++){let d=(x[i]||0)-(y[i]||0);if(d)return d}return 0}
+function options(){return(db?.devices||[]).map(d=>`<option>${esc(d.marketing_name)}</option>`).join("")}
+function check(model:string,version:string,build:string){const d=db?.devices.find(x=>x.marketing_name===model);if(!d)return "Choose a device.";if(!parts(version))return "Enter a valid version such as 17.3.1.";const rs=d.ios_compatibility.filter(x=>x.status==="verified");const found=rs.filter(x=>{const p=x.version.split(/[–-]/);return p.length===2&&cmp(version,p[0])>=0&&cmp(version,p[1])<=0});let out=d.research_status==="unknown"||!rs.length?'<b>UNKNOWN / NOT VERIFIED</b>':found.length?'<b>DOCUMENTED RANGE MATCH</b>':'<b>NO VERIFIED RANGE MATCH</b>';out+=`<p>Device: ${esc(d.marketing_name)} · ${esc(d.chip_family)}</p><p>Build entered: ${esc(build||"Not supplied")} (not individually validated)</p><p>Ranges: ${rs.map(x=>esc(x.tool+" "+x.version)).join("; ")||"None recorded"}</p><p>${esc(d.notes||"")}</p><p class="muted">A range match is not a guarantee for this exact build. Apple signing and downgrade availability are separate.</p>`;if(found.length)out+=found.map(x=>`<p>${esc(x.finding)}</p>`).join("");return out}
+function render(){document.querySelectorAll<HTMLButtonElement>(".nav").forEach(b=>b.classList.toggle("active",b.dataset.v===view));document.querySelector("#heading")!.textContent=titles[view];if(!db)return;
+const form=(id:string)=>`<div class="form-grid"><div><label>iPhone model</label><select id="${id}-model">${options()}</select></div><div><label>iOS version</label><input id="${id}-ios" placeholder="e.g. 17.3.1"></div><div><label>Build number (optional)</label><input id="${id}-build" placeholder="Reference only"></div></div><button class="primary" id="${id}-check">Check compatibility</button><div class="result" id="${id}-result">Enter the exact device and software details.</div>`;
+if(view==="overview")panel.innerHTML=`<div class="grid"><article class="card"><span class="tag good">DATABASE LOADED</span><div class="metric">${db.devices.length}</div><h3>Device records</h3><p>Last reviewed: ${esc(db.last_reviewed)}</p></article><article class="card"><span class="tag neutral">USB NOT IMPLEMENTED</span><h3>Device connection</h3><p>Manual identification is available. USB discovery is a later milestone.</p></article><article class="card wide"><h3>Quick compatibility check</h3>${form("home")}</article></div>`;
+if(view==="compat")panel.innerHTML=`<article class="card"><h3>Database-powered compatibility engine</h3><p>Uses verified version ranges in the bundled source-backed database.</p>${form("compat")}</article>`;
+if(view==="device")panel.innerHTML=`<article class="card"><h3>Device details — session only</h3><p>Do not enter serial number, IMEI, Apple Account, passcode, or recovery information.</p>${form("device")}<p class="muted">Manual details are not uploaded or persisted.</p></article>`;
+if(view==="methods")panel.innerHTML=`<div class="grid"><article class="card"><h3>Dopamine</h3><p>Use only when exact device and software meet current maintainer requirements.</p><a href="https://github.com/opa334/Dopamine" target="_blank">Official project ↗</a><br><a href="https://ios.cfw.guide/installing-dopamine/" target="_blank">iOS Guide ↗</a></article><article class="card"><h3>palera1n</h3><p>For supported A8–A11 hardware only. iPhone XS and newer are outside its supported hardware family.</p><a href="https://github.com/palera1n/palera1n" target="_blank">Official project ↗</a><br><a href="https://docs.palera.in/installing-palera1n/" target="_blank">Official documentation ↗</a></article><article class="card wide"><p class="warn">This app does not download, bundle, or execute third-party jailbreak binaries. Follow current official instructions and release notes.</p></article></div>`;
+if(view==="diagnostics")panel.innerHTML=`<article class="card"><h3>Read-only diagnostics</h3><ul><li>Use a trusted USB data cable.</li><li>Unlock your own device and approve the Trust prompt if shown.</li><li>Use current Apple device drivers/services on the host computer.</li><li>Never share passcodes, serial numbers, IMEI, or account credentials.</li></ul><div class="result">Automatic USB discovery, pairing checks, and log collection are not implemented yet.</div></article>`;
+if(view==="safety")panel.innerHTML=`<article class="card"><h3>Pre-flight safety checklist</h3><div class="safety-list"><label><input type="checkbox"> I own this device or have authorization.</label><label><input type="checkbox"> I recorded exact model, iOS version, and build.</label><label><input type="checkbox"> I completed and verified a backup.</label><label><input type="checkbox"> I read the official tool guide and warnings.</label><label><input type="checkbox"> I understand reboot, recovery, and data-loss risks.</label></div><div class="result warn"><b>Stop if compatibility is UNKNOWN.</b><p>No Activation Lock, passcode, MDM, or ownership-control bypass. Never restore or downgrade based only on a range match.</p></div><a href="https://github.com/grospelomboyjayson-ops/idevice-lab-/blob/main/docs/guides/safety-recovery.md" target="_blank">Full safety and recovery guide ↗</a></article>`;
+for(const id of ["home","compat","device"]){document.querySelector<HTMLButtonElement>("#"+id+"-check")?.addEventListener("click",()=>{const val=(s:string)=>document.querySelector<HTMLInputElement|HTMLSelectElement>("#"+id+s)?.value||"";document.querySelector("#"+id+"-result")!.innerHTML=check(val("-model"),val("-ios").trim(),val("-build").trim())})}
+}
+document.querySelectorAll<HTMLButtonElement>(".nav").forEach(b=>b.addEventListener("click",()=>{view=b.dataset.v||"overview";render()}));
+fetch("./device-compatibility.json").then(r=>{if(!r.ok)throw Error("Database request failed");return r.json()}).then(data=>{if(!Array.isArray(data.devices))throw Error("Invalid database");db=data;document.querySelector("#dbstatus")!.textContent=`Database loaded · ${data.devices.length} device records · reviewed ${data.last_reviewed}`;render()}).catch(()=>{document.querySelector("#dbstatus")!.textContent="Database unavailable. Compatibility checks are disabled.";});
