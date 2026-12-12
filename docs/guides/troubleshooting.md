@@ -1,5 +1,9 @@
 # Troubleshooting
 
+**Created by JaysonTech45 · iDevice Lab**  
+Project owner and maintainer: **JaysonTech45**.
+
+
 ## Dopamine app will not install or open
 Check the current iOS Guide for the installation route that matches the exact iOS version. Signing certificates and third-party signing services can expire. Do not install configuration profiles or certificates from untrusted sites.
 
@@ -20,3 +24,7 @@ Stop experimenting. Use the official tool's recovery/removal instructions and a 
 
 ## palera1n compatibility question
 palera1n's documented iPhone hardware support is A8–A11 (up to iPhone X), so it is not the route for iPhone XS and newer. A11 devices have important passcode/SEP caveats. Read https://docs.palera.in/installing-palera1n/ and https://github.com/palera1n/palera1n.
+
+---
+
+**iDevice Lab · JaysonTech45** — Project creator, owner, and maintainer: **JaysonTech45**.
